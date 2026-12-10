@@ -2,9 +2,14 @@
 
 Suite de vídeo con IA gratuita que se instala en tu propia VPS (Hostinger, Ubuntu 24.04).
 
+## ¿Aún no tienes VPS?
+
+Contrata una VPS **KVM 2** (8 GB de memoria) con **Ubuntu 24.04** en Hostinger:
+**[hostinger.es/fabio](https://hostinger.es/fabio)** y usa el cupón **FABIO** para tener descuento.
+
 ## Instalación
 
-Abre la consola web de tu VPS y pega esta línea:
+Abre la consola web de tu VPS (en Hostinger: tu VPS → *Terminal*) y pega esta línea:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Partner360/suite-video-instalar/main/instalar.sh | bash
@@ -20,6 +25,17 @@ curl -fsSL https://raw.githubusercontent.com/Partner360/suite-video-instalar/mai
 
 ## Antes de ejecutarlo
 
-El instalador ([instalar.sh](instalar.sh)) es corto a propósito para que puedas leerlo. Solo instala Docker, descarga la suite en `/opt/suite-video` y la arranca. No da acceso a tu VPS a nadie más.
+El instalador ([instalar.sh](instalar.sh)) es corto a propósito para que puedas leerlo. Hace esto:
 
-Puedes volver a ejecutarlo cuando quieras: conserva tus ajustes.
+1. Comprueba que la VPS tiene memoria y disco suficientes, y crea memoria de reserva si no la hay.
+2. Activa la seguridad básica: actualizaciones de seguridad automáticas y un cortafuegos que solo deja abierta la web y la consola.
+3. Instala Docker y descarga la suite en `/opt/suite-video`.
+4. Prepara tus ajustes privados (solo la primera vez) y arranca la suite.
+
+No da acceso a tu VPS a nadie más.
+
+## Actualizar
+
+Desde el panel: **Actualizar la suite** (abajo del todo). Se hace una copia de seguridad antes y, si algo sale mal, la suite vuelve sola a la versión anterior.
+
+Si tu suite se instaló antes de que existiera ese botón, vuelve a pegar la línea de instalación una vez: conserva tus vídeos, claves y ajustes.
