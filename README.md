@@ -5,7 +5,7 @@ Suite de vídeo con IA gratuita que se instala en tu propia VPS (Hostinger, Ubun
 ## ¿Aún no tienes VPS?
 
 Contrata una VPS **KVM 2** (8 GB de memoria) con **Ubuntu 24.04** en Hostinger:
-**[hostinger.es/fabio](https://hostinger.es/fabio)** y usa el cupón **FABIO** para tener descuento.
+**[hostinger.es/fabio](https://hostinger.es/fabio)** y usa el cupón **FABIO** para tener un **10 % de descuento**.
 
 ## Instalación
 
