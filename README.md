@@ -1,6 +1,6 @@
-# Instalar Suite Vídeo
+# Instalar Partner 360 Studio
 
-Suite de vídeo con IA gratuita que se instala en tu propia VPS (Hostinger, Ubuntu 24.04).
+**Partner 360 Studio** es una suite de vídeo con IA gratuita que se instala en tu propia VPS (Hostinger, Ubuntu 24.04).
 
 ## ¿Aún no tienes VPS?
 

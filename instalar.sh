@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instalador de Suite Vídeo para una VPS con Ubuntu 24.04.
+# Instalador de Partner 360 Studio para una VPS con Ubuntu 24.04.
 #
 # Uso (una sola línea, como root):
 #   curl -fsSL https://raw.githubusercontent.com/Partner360/suite-video-instalar/main/instalar.sh | bash
@@ -18,6 +18,7 @@ CARPETA=/opt/suite-video
 
 [ "$(id -u)" -eq 0 ] || { echo "Ejecútalo como root (o pon 'sudo' delante de 'bash')."; exit 1; }
 
+echo "==> Instalando Partner 360 Studio"
 echo "==> 1/5 Comprobando la VPS..."
 MEMORIA_GB=$(( $(awk '/MemTotal/ {print $2}' /proc/meminfo) / 1024 / 1024 ))
 DISCO_GB=$(df -BG --output=avail / | tail -1 | tr -dc 0-9)
@@ -44,7 +45,7 @@ if ! ufw status | grep -q "Status: active"; then
   ufw allow 80/tcp >/dev/null && ufw allow 443/tcp >/dev/null && ufw --force enable >/dev/null
 fi
 
-echo "==> 3/5 Descargando la suite..."
+echo "==> 3/5 Descargando Partner 360 Studio..."
 mkdir -p "$CARPETA/datos"
 cd "$CARPETA"
 docker pull -q "$IMAGEN"
@@ -76,7 +77,8 @@ docker compose up -d --remove-orphans
 source .env
 
 echo
-echo "¡Listo! Abre tu panel en:   https://$DOMINIO"
+echo "¡Listo! Partner 360 Studio está instalado."
+echo "Abre tu panel en:   https://$DOMINIO"
 echo "Código de alta (te lo pedirá la primera vez):   $CODIGO_ALTA"
 echo "Si no carga al momento, espera 1 minuto: se está creando el candado HTTPS."
 echo "Para actualizar en el futuro no hace falta volver aquí: usa el botón «Actualizar la suite» del panel."
