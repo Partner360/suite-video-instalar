@@ -5,7 +5,7 @@
 ## ¿Aún no tienes VPS?
 
 Contrata una VPS **KVM 2** (8 GB de memoria) con **Ubuntu 24.04** en Hostinger:
-**[hostinger.es/fabio](https://hostinger.es/fabio)** y usa el cupón **FABIO** para tener un **10 % de descuento**.
+**[hostinger.com/FABIOVPS10](https://hostinger.com/FABIOVPS10)** y usa el cupón **FABIO** para tener un **10 % de descuento**.
 
 ## Instalación
 
